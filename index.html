@@ -123,6 +123,13 @@
     window.location.replace(nearest.path);
   }
 
+  // Debug override: add ?chooser=1 to the URL to force the splash for testing,
+  // bypassing geolocation entirely (e.g. getbwd.com/?chooser=1).
+  if (window.location.search.indexOf("chooser=1") !== -1){
+    showChooser();
+    return;
+  }
+
   // Abort the lookup if it takes too long, so visitors are never stuck on a spinner.
   var controller = ("AbortController" in window) ? new AbortController() : null;
   var timedOut = false;
