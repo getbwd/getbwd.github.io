@@ -9,8 +9,8 @@
 
   var headerHTML = `
 <div class="topbar"><div class="wrap">
-  <div class="left">Serving Flint, Burton, Grand Blanc &amp; Mid-Michigan</div>
-  <div class="right">Residential &amp; Commercial<span class="sep">|</span>Mon&ndash;Fri 7am&ndash;8pm, Sat&ndash;Sun 7am&ndash;9pm</div>
+  <div class="msg"><strong>Spring cleanup season is here.</strong> Book your yard refresh before the spring rush.</div>
+  <a href="/flint/services/spring-cleanup/" class="pill">Book Spring Cleanup &rarr;</a>
 </div></div>
 
 <header>
