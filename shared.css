@@ -47,6 +47,7 @@ h1,h2,h3,.display{font-family:'Montserrat',sans-serif;font-weight:800;line-heigh
 .topbar .pill{display:inline-block;background:var(--orange);color:#fff;font-weight:700;font-size:12.5px;
     padding:7px 16px;border-radius:999px;white-space:nowrap;transition:background .15s}
 .topbar .pill:hover{background:var(--orange-dk)}
+.topbar .pill svg{width:11px;height:11px;color:#fff;vertical-align:-1px;margin-left:2px}
 @media(max-width:600px){.topbar .wrap{gap:8px}.topbar .msg{font-size:13px}}
 
 /* ---- header ---- */
@@ -201,6 +202,18 @@ a.service-card:hover{transform:translateY(-3px);box-shadow:0 16px 30px -16px rgb
 /* 16px prevents iOS Safari from auto-zooming the page on focus */
 @media(max-width:1024px){.field input, .field select, .field textarea{font-size:16px}}
 .contact-side .contact-card{margin-bottom:16px}
+
+/* ---- quote-funnel choice cards (hub page) ---- */
+.choice-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:900px;margin:0 auto}
+@media(max-width:700px){.choice-grid{grid-template-columns:1fr}}
+.choice-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:36px 32px;box-shadow:var(--shadow);transition:transform .2s ease, box-shadow .2s ease;display:flex;flex-direction:column}
+.choice-card:hover{transform:translateY(-4px);box-shadow:0 20px 36px -18px rgba(0,0,0,.3)}
+.choice-card .svc-ic{width:56px;height:56px;border-radius:14px}
+.choice-card .svc-ic svg{width:26px;height:26px}
+.choice-card h3{font-family:'Montserrat',sans-serif;font-weight:800;font-size:20px;margin:20px 0 8px}
+.choice-card p{color:var(--gray);font-size:14.5px;line-height:1.6;margin-bottom:24px;flex:1}
+.direct-line{text-align:center;margin-top:44px;color:var(--gray);font-size:14.5px}
+.direct-line a{color:var(--orange-dk);font-weight:700}
 
 /* ---- footer ---- */
 footer{background:var(--ink);color:#b8b8ba;padding:56px 0 26px}

@@ -10,7 +10,7 @@
   var headerHTML = `
 <div class="topbar"><div class="wrap">
   <div class="msg"><strong>Spring cleanup season is here.</strong> Book your yard refresh before the spring rush.</div>
-  <a href="/flint/services/spring-cleanup/" class="pill">Book Spring Cleanup &rarr;</a>
+  <a href="/flint/services/spring-cleanup/" class="pill">Book Spring Cleanup <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-1px"><path d="M9 5l7 7-7 7"/></svg></a>
 </div></div>
 
 <header>
