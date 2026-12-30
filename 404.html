@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-<link rel="stylesheet" href="../shared.css">
+<link rel="stylesheet" href="/shared.css">
 
 <style>
   .error-section{padding:120px 24px 140px;text-align:center;background:var(--cream, #FAF8F5)}
@@ -43,19 +43,52 @@
     <h1>This Spot Hasn&rsquo;t Been Mowed Yet</h1>
     <p>The page you&rsquo;re looking for doesn&rsquo;t exist, or the link got cut off somewhere. Let&rsquo;s get you back on solid ground.</p>
     <div class="error-actions">
-      <a href="/" class="btn btn-primary">Back to Home</a>
-      <a href="/contact/" class="btn btn-outline">Contact Us</a>
+      <a href="/" id="lnk-home" class="btn btn-primary">Back to Home</a>
+      <a href="/contact/" id="lnk-contact" class="btn btn-outline">Contact Us</a>
     </div>
     <nav class="error-links">
-      <a href="/services/">All Services</a>
-      <a href="/service-area/">Service Area</a>
-      <a href="/commercial/">Commercial</a>
-      <a href="/contact/">About Us</a>
+      <a href="/services/" id="lnk-services">All Services</a>
+      <a href="/service-area/" id="lnk-service-area">Service Area</a>
+      <a href="/commercial/" id="lnk-commercial">Commercial</a>
+      <a href="/about/" id="lnk-about">About Us</a>
     </nav>
   </section>
 </main>
 
 <div id="site-footer"></div>
-<script src="../shell.js" defer></script>
+<script>
+(function(){
+  // Figure out which market this 404 happened under, so the right header/footer
+  // (and the right nav links) load no matter how deep the broken URL was.
+  var path = window.location.pathname;
+  var prefix = "";
+  var shellSrc = "/shell.js";
+  if (path.indexOf("/flint/") === 0){
+    prefix = "/flint";
+    shellSrc = "/flint/flint-shell.js";
+  } else if (path.indexOf("/green-bay/") === 0){
+    prefix = "/green-bay";
+    shellSrc = "/green-bay/green-bay-shell.js";
+  }
+
+  var links = {
+    "lnk-home":          prefix + "/",
+    "lnk-contact":       prefix + "/contact/",
+    "lnk-services":      prefix + "/services/",
+    "lnk-service-area":  prefix + "/service-area/",
+    "lnk-commercial":    prefix + "/commercial/",
+    "lnk-about":         prefix + "/about/"
+  };
+  for (var id in links){
+    var el = document.getElementById(id);
+    if (el) el.setAttribute("href", links[id]);
+  }
+
+  var s = document.createElement("script");
+  s.src = shellSrc;
+  s.defer = true;
+  document.body.appendChild(s);
+})();
+</script>
 </body>
 </html>
