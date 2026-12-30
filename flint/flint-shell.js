@@ -15,7 +15,7 @@
 
 <header>
   <div class="wrap"><nav>
-    <a href="/flint/"><img src="https://getbwd.com/images/branding/logo.png" alt="BWD Services" width="160" height="48"></a>
+    <a href="/flint/"><img src="https://getbwd.com/images/branding/logo.svg" alt="BWD Services" width="160" height="48"></a>
     <div class="nav-links">
       <button id="servicesBtn" aria-expanded="false">Services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></button><a href="/flint/service-area/">Service Area</a><a href="/flint/commercial/">Commercial</a><a href="/flint/about/">About Us</a><a href="/flint/contact/">Contact</a>
     </div>
@@ -53,7 +53,7 @@
   <div class="wrap">
     <div class="footer-top">
       <div class="footer-brand">
-        <img src="https://getbwd.com/images/branding/logo.png" alt="BWD Services" width="140" height="42" loading="lazy">
+        <img src="https://getbwd.com/images/branding/logo-dark.svg" alt="BWD Services" width="140" height="42" loading="lazy">
         <p>Spring cleanup, lawn care, and landscaping for residential and commercial properties in Flint, MI and the surrounding communities.</p>
       </div>
       <div class="footer-cols">
